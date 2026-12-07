@@ -1,0 +1,49 @@
+{
+  "games": [
+    {
+      "id": "statle",
+      "name": "Statle",
+      "tagline": {
+        "en": "Guess the country from its statistics.",
+        "es": "Adivina el país por sus estadísticas.",
+        "fr": "Devinez le pays grâce à ses statistiques.",
+        "de": "Errate das Land anhand seiner Statistiken."
+      },
+      "url": "/statle/",
+      "icon": "/images/minigames/statle.png",
+      "storageKey": "statle",
+      "launchDate": "2025-11-03",
+      "maxGuesses": 6
+    },
+    {
+      "id": "trainle",
+      "name": "Trainle",
+      "tagline": {
+        "en": "Guess the country from its railways.",
+        "es": "Adivina el país por sus ferrocarriles.",
+        "fr": "Devinez le pays grâce à ses voies ferrées.",
+        "de": "Errate das Land anhand seiner Bahnstrecken."
+      },
+      "url": "/trainle/",
+      "icon": "/images/minigames/trainle.png",
+      "storageKey": "trainle",
+      "launchDate": "2026-12-07",
+      "maxGuesses": 6
+    },
+    {
+      "id": "peakle",
+      "name": "Peakle",
+      "tagline": {
+        "en": "Find the country's highest point.",
+        "es": "Encuentra el punto más alto del país.",
+        "fr": "Trouvez le point culminant du pays.",
+        "de": "Finde den höchsten Punkt des Landes."
+      },
+      "url": "/peakle/",
+      "icon": "/images/minigames/peakle.png",
+      "storageKey": "peakle",
+      "launchDate": "2099-01-01",
+      "maxGuesses": 6
+    }
+  ]
+}
