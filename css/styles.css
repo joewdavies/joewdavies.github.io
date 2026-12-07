@@ -280,3 +280,74 @@ footer {
     text-align: center;
     padding: 4rem 1.5rem;
 }
+
+/* Minigames: link buttons in the teal of the games' own icons */
+.games {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.game {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    text-decoration: none;
+    color: #fff;
+    background: #006e5c;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px var(--shadow);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.game:hover {
+    background: #005546;
+    box-shadow: 0 6px 14px var(--shadow-hover);
+    transform: translateY(-2px);
+}
+
+.game img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.game-text {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    line-height: 1.4;
+}
+
+.game-text strong {
+    font-size: 1.35rem;
+}
+
+.game-play {
+    padding: 0.35rem 1.1rem;
+    font-weight: 600;
+    color: #006e5c;
+    background: #fff;
+    border-radius: 999px;
+}
+
+.minigames-page section {
+    max-width: 520px;
+}
+
+@media (max-width: 359px) {
+    .game-play {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .game {
+        transition: none;
+    }
+
+    .game:hover {
+        transform: none;
+    }
+}
