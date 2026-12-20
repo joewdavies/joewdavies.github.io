@@ -57,7 +57,7 @@
     </script>
 
     <!-- css -->
-    <link rel="stylesheet" href="./css/styles.css?v=4">
+    <link rel="stylesheet" href="./css/styles.css?v=5">
 
     <!-- GoatCounter -->
     <script data-goatcounter="https://joewdavies.goatcounter.com/count" async
@@ -72,6 +72,7 @@
         <p>Cartographer, visualization designer and consultant.</p>
         <nav aria-label="Main">
             <a href="#about">About</a>
+            <a href="#journey">Journey</a>
             <a href="#gallery">Gallery</a>
             <a href="#projects">Projects</a>
             <a href="#minigames">Minigames</a>
@@ -108,6 +109,37 @@
             <p>Hello there! I'm Joe and I love maps.</p>
             <p>I am committed to exploring new ways of using visualization design principles and cartographic best
                 practices to help derive meaningful insight from geographic information.</p>
+        </section>
+
+        <section id="journey" aria-labelledby="journey-heading">
+            <h2 id="journey-heading">Journey</h2>
+
+            <div class="town-map">
+                <img src="images/journey/map.png" width="560" height="480" loading="lazy" decoding="async"
+                    alt="Pixel-art map of Europe in the style of a handheld video game, marking Cardiff, Exeter, Madrid and Luxembourg.">
+                <img class="trainer" src="images/journey/trainer.png" alt="" width="32" height="32" hidden>
+            </div>
+
+            <!-- data-x and data-y are EPSG:3035 metres -->
+            <div class="places">
+                <details class="place study" name="journey" data-x="3411202" data-y="3234715" open>
+                    <summary>Cardiff <span>Study</span></summary>
+                    <p>Grew up and went to school here.</p>
+                </details>
+                <details class="place study" name="journey" data-x="3371588" data-y="3155970">
+                    <summary>Exeter <span>Study</span></summary>
+                    <p>BSc Geography with Spanish, University of Exeter, 2011–2015.</p>
+                </details>
+                <details class="place work" name="journey" data-x="3159377" data-y="2029876">
+                    <summary>Madrid <span>Work</span></summary>
+                    <p>Junior Developer at Webpac, 2016.<br>Frontend Developer at COTESA, 2017–2019.</p>
+                </details>
+                <details class="place work" name="journey" data-x="4041406" data-y="2951614">
+                    <summary>Luxembourg <span>Work</span></summary>
+                    <p>Frontend GIS and Data Visualization Developer at the European Commission (Eurostat) and Bilbomática, 2019–present.</p>
+                </details>
+            </div>
+            <p class="map-credit">Projection: EPSG:3035. Boundaries: &copy; EuroGeographics. Relief: Mapzen Terrain Tiles.</p>
         </section>
 
         <section id="gallery" aria-labelledby="gallery-heading">
@@ -322,6 +354,7 @@
 
     <script src="./js/main.js?v=3"></script>
     <script src="./js/carousel.js?v=3"></script>
+    <script src="./js/journey.js?v=1"></script>
 </body>
 
 </html>
