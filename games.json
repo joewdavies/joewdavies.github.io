@@ -44,6 +44,21 @@
       "storageKey": "peakle",
       "launchDate": "2026-12-10",
       "maxGuesses": 6
+    },
+    {
+      "id": "crossworld",
+      "name": "Crossworld",
+      "tagline": {
+        "en": "Solve a crossword of places on the map.",
+        "es": "Resuelve un crucigrama de lugares en el mapa.",
+        "fr": "Résolvez des mots croisés de lieux sur la carte.",
+        "de": "Löse ein Kreuzworträtsel aus Orten auf der Karte."
+      },
+      "url": "/crossworld/",
+      "icon": "/images/minigames/crossworld.png",
+      "storageKey": "crossworld",
+      "launchDate": "2026-12-20",
+      "maxGuesses": 6
     }
   ]
 }

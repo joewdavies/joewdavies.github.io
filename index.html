@@ -57,7 +57,7 @@
     </script>
 
     <!-- css -->
-    <link rel="stylesheet" href="./css/styles.css?v=7">
+    <link rel="stylesheet" href="./css/styles.css?v=8">
 
     <!-- GoatCounter -->
     <script data-goatcounter="https://joewdavies.goatcounter.com/count" async
@@ -72,11 +72,12 @@
             <h1>Joseph Davies</h1>
             <p>Cartographer and visualization designer.</p>
             <nav aria-label="Main">
+                <a href="#about">About</a>
                 <a href="#gallery">Gallery</a>
                 <a href="#projects">Projects</a>
                 <a href="#journey">Journey</a>
-                <a href="#about">About</a>
                 <a href="#minigames">Minigames</a>
+                <a href="#contact">Contact</a>
             </nav>
             <div class="social-links">
                 <a href="https://github.com/joewdavies" target="_blank" rel="noopener noreferrer"
@@ -110,6 +111,14 @@
     </header>
 
     <main id="main">
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About</h2>
+
+            <p>Hello there! I'm Joe and I love maps.</p>
+            <p>I am committed to exploring new ways of using visualization design principles and cartographic best
+                practices to help derive meaningful insight from geographic information.</p>
+        </section>
+
         <section id="gallery" aria-labelledby="gallery-heading">
             <h2 id="gallery-heading">Gallery</h2>
 
@@ -374,19 +383,6 @@
             <p class="map-credit">Projection: EPSG:3035. Boundaries: &copy; EuroGeographics. Relief: Mapzen Terrain Tiles.</p>
         </section>
 
-        <section id="about" aria-labelledby="about-heading">
-            <h2 id="about-heading">About</h2>
-
-            <p>Hello there! I'm Joe and I love maps.</p>
-            <p>I am committed to exploring new ways of using visualization design principles and cartographic best
-                practices to help derive meaningful insight from geographic information.</p>
-            <h3 id="contact">Contact</h3>
-            <p>Email: <a id="email" href="#contact" data-user="jwd101" data-domain="gmail.com">jwd101 [at] gmail [dot]
-                    com</a></p>
-            <p>GitHub: <a href="https://github.com/joewdavies" target="_blank" rel="noopener noreferrer">@joewdavies<span
-                        class="visually-hidden"> (opens in a new tab)</span></a></p>
-        </section>
-
         <section id="minigames" aria-labelledby="minigames-heading">
             <h2 id="minigames-heading">Minigames</h2>
             <p>A new puzzle every day.</p>
@@ -415,8 +411,24 @@
                     </span>
                     <span class="game-play" aria-hidden="true">Play</span>
                 </a>
+                <a class="game" href="/crossworld/">
+                    <img src="images/minigames/crossworld.png" alt="" width="56" height="56">
+                    <span class="game-text">
+                        <strong>Crossworld</strong>
+                        <span>Solve a crossword of places on the map.</span>
+                    </span>
+                    <span class="game-play" aria-hidden="true">Play</span>
+                </a>
             </div>
             <p><a href="/minigames/">All minigames</a></p>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+            <p>Email: <a id="email" href="#contact" data-user="jwd101" data-domain="gmail.com">jwd101 [at] gmail [dot]
+                    com</a></p>
+            <p>GitHub: <a href="https://github.com/joewdavies" target="_blank" rel="noopener noreferrer">@joewdavies<span
+                        class="visually-hidden"> (opens in a new tab)</span></a></p>
         </section>
     </main>
 
