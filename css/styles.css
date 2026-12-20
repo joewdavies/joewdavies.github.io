@@ -351,3 +351,116 @@ footer {
         transform: none;
     }
 }
+
+/* Journey: handheld-game town map */
+.town-map {
+    position: relative;
+    max-width: 560px;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+.town-map img {
+    display: block;
+    image-rendering: pixelated;
+}
+
+.town-map > img:first-child {
+    width: 100%;
+    height: auto;
+}
+
+.town-map .marker {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border: 2px solid #222831;
+    transform: translate(-50%, -50%);
+}
+
+.marker.study,
+.place.study summary span::before {
+    background: #f2b632;
+}
+
+.marker.work,
+.place.work summary span::before {
+    background: #e0453a;
+    border-radius: 50%;
+}
+
+.town-map .trainer {
+    position: absolute;
+    z-index: 1;
+    transform: translate(-50%, -100%);
+    transition: left 0.8s linear, top 0.8s linear;
+}
+
+.town-map .trainer[hidden] {
+    display: none;
+}
+
+.places {
+    max-width: 528px;
+    margin: 0.75rem auto 0;
+    padding: 0.5rem 0.75rem;
+    font-family: ui-monospace, Consolas, monospace;
+    background: var(--card);
+    border: 4px double var(--muted);
+    border-radius: 8px;
+}
+
+.place summary {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.25rem 0;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+
+.place summary::-webkit-details-marker {
+    display: none;
+}
+
+.place summary::before {
+    content: "\25B6" / "";
+    width: 1.5rem;
+    opacity: 0;
+}
+
+.place[open] summary::before,
+.place summary:hover::before {
+    opacity: 1;
+}
+
+.place summary span {
+    margin-left: auto;
+    font-weight: 400;
+    color: var(--muted);
+}
+
+.place summary span::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 0.5rem;
+    border: 2px solid #222831;
+}
+
+.place p {
+    margin: 0 0 0.5rem 1.5rem;
+}
+
+.map-credit {
+    font-size: 0.8rem;
+    text-align: center;
+    color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .town-map .trainer {
+        transition: none;
+    }
+}
