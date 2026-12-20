@@ -17,7 +17,7 @@ if (townMap) {
 
   places.forEach(place => {
     const marker = document.createElement('span');
-    marker.className = `marker ${place.el.classList.contains('study') ? 'study' : 'work'}`;
+    marker.className = place.el.className.replace('place', 'marker');
     moveTo(marker, place);
     townMap.append(marker);
     place.el.addEventListener('toggle', () => { if (place.el.open) moveTo(trainer, place); });

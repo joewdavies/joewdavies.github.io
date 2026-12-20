@@ -389,6 +389,11 @@ footer {
     border-radius: 50%;
 }
 
+.marker.study.work,
+.place.study.work summary span::before {
+    background: linear-gradient(90deg, #f2b632 50%, #e0453a 50%);
+}
+
 .town-map .trainer {
     position: absolute;
     z-index: 1;
