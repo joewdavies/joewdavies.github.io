@@ -19,9 +19,10 @@
     <meta name="description"
         content="Joseph Davies is a cartographer and visualization designer. Maps, data visualization and open-source mapping libraries.">
     <meta name="author" content="Joseph Davies">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large">
 
     <!-- Socials -->
+    <meta property="og:site_name" content="Joseph Davies">
     <meta property="og:title" content="Joseph Davies – Cartographer">
     <meta property="og:description"
         content="Cartographer and visualization designer. Maps, data visualization and open-source mapping libraries.">
@@ -41,17 +42,30 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Joseph Davies",
-        "url": "https://joewdavies.github.io/",
-        "jobTitle": "Cartographer",
-        "description": "Cartographer and visualization designer.",
-        "image": "https://joewdavies.github.io/images/og-image.jpg",
-        "sameAs": [
-            "https://github.com/joewdavies",
-            "https://www.linkedin.com/in/joewdavies",
-            "https://bsky.app/profile/joewdavies.bsky.social",
-            "https://observablehq.com/@joewdavies"
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "name": "Joseph Davies",
+                "url": "https://joewdavies.github.io/",
+                "publisher": {
+                    "@id": "https://joewdavies.github.io/#person"
+                }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://joewdavies.github.io/#person",
+                "name": "Joseph Davies",
+                "url": "https://joewdavies.github.io/",
+                "jobTitle": "Cartographer",
+                "description": "Cartographer and visualization designer.",
+                "image": "https://joewdavies.github.io/images/og-image.jpg",
+                "sameAs": [
+                    "https://github.com/joewdavies",
+                    "https://www.linkedin.com/in/joewdavies",
+                    "https://bsky.app/profile/joewdavies.bsky.social",
+                    "https://observablehq.com/@joewdavies"
+                ]
+            }
         ]
     }
     </script>
@@ -427,6 +441,14 @@
                     <span class="game-text">
                         <strong>Crossworld</strong>
                         <span>Solve a crossword of places on the map.</span>
+                    </span>
+                    <span class="game-play" aria-hidden="true">Play</span>
+                </a>
+                <a class="game" href="/hople/">
+                    <img src="images/minigames/hople.png" alt="" width="56" height="56">
+                    <span class="game-text">
+                        <strong>Hople</strong>
+                        <span>Hop from city to city to reach the destination.</span>
                     </span>
                     <span class="game-play" aria-hidden="true">Play</span>
                 </a>
