@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://joewdavies.github.io/sitemap.xml
 Sitemap: https://joewdavies.github.io/spanish-election-map/sitemap.xml
+Sitemap: https://joewdavies.github.io/routes-of-exploration/sitemap.xml
